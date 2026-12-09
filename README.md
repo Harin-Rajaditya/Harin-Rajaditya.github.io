@@ -28,7 +28,7 @@ python -m http.server 8000
 Visit `http://localhost:8000`. No dependencies, backend, build step, or API keys are required.
 
 ## Publish with GitHub Pages
-Target repository: https://github.com/Harin-Rajaditya/25cs249-create.github.io
+Target repository: https://github.com/Harin-Rajaditya/Harin-Rajaditya.github.io
 
 1. Keep the site files in the repository root on `main`.
 2. Preserve the existing `CNAME` file containing `harinrajaditya.me`.
