@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A temporary monogram placeholder. Replace this file with a portrait photograph.</desc>
+  <rect width="600" height="600" fill="#e9dfd1"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#b8a99a" stroke-width="2"/>
+  <circle cx="300" cy="300" r="218" fill="#f5f2eb"/>
+  <text x="300" y="322" fill="#a74328" font-family="Georgia,serif" font-size="166" text-anchor="middle" letter-spacing="-14">HR.</text>
+  <path d="M110 466H490" stroke="#b8a99a" stroke-width="1"/>
+  <text x="300" y="502" fill="#76695f" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" letter-spacing="4">ADD PORTRAIT PHOTO</text>
+</svg>
